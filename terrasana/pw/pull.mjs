@@ -245,32 +245,30 @@ async function riseEdiblesStore(s) {
     const show = r.show || {};
     const seedSum = Object.entries(show).filter(([k]) => /^refinementList%5Broot_types%5D%5B%5D=(edible|tincture)$/.test(k)).reduce((a, [, v]) => a + v, 0);
     if (seedSum && r.n < seedSum) {
-      // LEAN misses products that sit past the 24-hit cap in every query it makes; the saturation
-      // pass from RUNRISE (category x brand_subtype, then brand x brand_subtype) finds the rest.
-      log(`edibles:${s.key} n ${r.n} < showing ${seedSum}; running the saturation pass`);
-      await page.evaluate(t => { window.PW_TARGET = t; }, seedSum);
-      await page.evaluate(() => { window.RDONE = false; window.RPHASE = "saturate"; (async () => {
+      // LEAN only learns brands from products it has already seen, so a small brand that never
+      // surfaces inside a 24-hit page is never queried. The seed payload carries the store-wide
+      // brand facet; query root_types x brand for every facet brand LEAN did not reach. Time-boxed.
+      const seen = new Set(await page.evaluate(() => window.RVALS("brand")));
+      const todo = (r.facetBrands || []).filter(b => !seen.has(b));
+      log(`edibles:${s.key} n ${r.n} < showing ${seedSum}; sweeping ${todo.length} facet brand(s) LEAN never reached`);
+      await page.evaluate(([brands, target]) => { window.RDONE = false; window.RPHASE = "brandsweep"; (async () => {
         try {
-          const CATS = ["hybrid", "indica", "sativa", "cbd"], RT = ["edible", "tincture"];
-          const subs = window.RVALS("brand_subtype"), brands = window.RVALS("brand");
-          const target = window.PW_TARGET || 0, deadline = Date.now() + (window.PW_SAT_MS || 3 * 60 * 1000);
-          const more = () => window.RCOUNT() < target && Date.now() < deadline;   // time-boxed: a few rows are not worth 15 minutes
-          for (const c of CATS) for (const s of subs) { if (!more()) break; await window.RQUERY([["category", c], ["brand_subtype", s]]); }
-          for (const rt of RT) for (const b of brands) for (const c of CATS) { if (!more()) break; await window.RQUERY([["root_types", rt], ["brand", b], ["category", c]]); }
-          for (const b of brands) for (const s of subs) { if (!more()) break; await window.RQUERY([["brand", b], ["brand_subtype", s]]); }
+          const deadline = Date.now() + (window.PW_SAT_MS || 4 * 60 * 1000);
+          for (const b of brands) { if (window.RCOUNT() >= target || Date.now() > deadline) break;
+            for (const rt of ["edible", "tincture"]) await window.RQUERY([["root_types", rt], ["brand", b]]); }
         } catch (e) { window.RPHASE = "EX " + String(e).slice(0, 80); }
-        window.RPHASE = "complete"; window.RDONE = true; })(); });
+        window.RPHASE = "complete"; window.RDONE = true; })(); }, [todo, seedSum]);
       const rep2 = await pollUntil(page, () => window.REPORT(), null, /done true/, STORE_TIMEOUT);
-      rec.topup = rep2;
+      rec.sweep = rep2; rec.sweepBrands = todo.length;
       r = await page.evaluate(() => window.PWRISE());
     }
     const rows = r.erows || [];
-    Object.assign(rec, { listed: r.n, total: r.n, tested: rows.length, brands: r.brands, storeIds: r.storeIds, showing: seedSum || null, rows: rows.length });
+    Object.assign(rec, { listed: r.n, total: r.n, tested: rows.length, brands: r.brands, facetBrands: (r.facetBrands || []).length, http: r.http, storeIds: r.storeIds, showing: seedSum || null, rows: rows.length });
     const f = path.join(WORK, "_scratch", "edibles_pull", `_e_${s.key}.txt`);
     fs.writeFileSync(f, rows.length ? rows.join("\n") + "\n" : "");
     fs.copyFileSync(f, path.join(OUT, `e_${s.key}.txt`));
     if (r.storeIds && (r.storeIds.length !== 1 || r.storeIds[0] !== "6013")) rec.warn = `store ids ${r.storeIds.join(",")} (expected 6013)`;
-    if (seedSum && r.n < seedSum) rec.warn = (rec.warn ? rec.warn + "; " : "") + `n ${r.n} < showing ${seedSum} (rate-limit under-count?)`;
+    if (seedSum && r.n < seedSum) rec.warn = (rec.warn ? rec.warn + "; " : "") + `n ${r.n} < showing ${seedSum}` + (r.http && Object.keys(r.http).some(k => k !== "200") ? ` (HTTP ${JSON.stringify(r.http)})` : " (all HTTP 200; the menu count may include items no facet exposes)");
     if (s.expect && r.n < s.expect * 0.6) rec.warn = (rec.warn ? rec.warn + "; " : "") + `n ${r.n} well under expected ~${s.expect}`;
     rec.status = rows.length ? "ok" : "empty";
   } catch (e) {

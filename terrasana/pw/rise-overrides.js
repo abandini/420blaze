@@ -17,13 +17,37 @@
   const _sleep = W.SLEEP;
   W.SLEEP = ms => new Promise(r => setTimeout(r, Math.max(ms || 0, FLOOR)));
 
+  // Every listing's "Showing N products", the store-wide brand facet (values only — the counts are
+  // store-wide and mean nothing per root type), and HTTP status counts. _e_rise.js's RFETCH takes a
+  // query string, _f_rise.js's a path; both return text, so the wrapper is shared.
   W.RSHOW = W.RSHOW || {};
+  W.RBRANDS = W.RBRANDS || new Set();
+  W.PW_HTTP = W.PW_HTTP || {};
+  W.RFACETBRANDS = t => {
+    const out = [];
+    for (const key of ['\\"brand\\":[', '"brand":[']) {
+      const k = t.indexOf(key); if (k < 0) continue;
+      const open = t.indexOf("[", k); let d = 0, end = -1;
+      for (let i = open; i < t.length && i - open < 200000; i++) { if (t[i] === "[") d++; else if (t[i] === "]") { d--; if (d === 0) { end = i; break; } } }
+      if (end < 0) continue;
+      let a = null; const raw = t.slice(open, end + 1);
+      try { a = JSON.parse(raw); } catch (e) { try { a = JSON.parse(raw.replace(/\\"/g, '"').replace(/\\\\/g, "\\")); } catch (e2) {} }
+      if (Array.isArray(a)) for (const o of a) { const v = o && (o.value != null ? o.value : o.label); if (v) out.push(String(v)); }
+      if (out.length) break;
+    }
+    return out;
+  };
   if (typeof W.RFETCH === "function") {
-    const _rf = W.RFETCH;
+    const isQS = W.RFETCH.toString().includes('"?"');          // _e_rise.js signature: RFETCH(qs)
     W.RFETCH = async arg => {
-      const t = await _rf(arg);
-      const m = typeof t === "string" ? t.match(/Showing\s+(\d+)\s+product/i) : null;
+      const url = isQS ? W.RBASE + "?" + arg : arg;
+      const r = await fetch(url, isQS ? {} : { headers: { "RSC": "1" } });
+      W.PW_HTTP[r.status] = (W.PW_HTTP[r.status] || 0) + 1;
+      if (r.status === 429) throw new Error("HTTP 429");       // surface a rate-limit instead of a silent empty parse
+      const t = await r.text();
+      const m = t.match(/Showing\s+(\d+)\s+product/i);
       if (m) W.RSHOW[String(arg)] = parseInt(m[1], 10);
+      for (const b of W.RFACETBRANDS(t)) W.RBRANDS.add(b);
       return t;
     };
   }
@@ -74,6 +98,8 @@
       out.brands = typeof W.RVALS === "function" ? W.RVALS("brand").length : null;
       out.erows = ks.map(k => W.RMKROW(W.RSEEN[k]));
       out.storeIds = [...new Set(ks.map(k => String(W.RSEEN[k].store_id)))];
+      out.facetBrands = [...W.RBRANDS];
+      out.http = W.PW_HTTP;
     }
     return out;
   };
