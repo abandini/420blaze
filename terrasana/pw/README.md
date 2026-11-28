@@ -75,3 +75,9 @@ Efficacy: `compare.py` lines up each workbook from both sides (row counts, pull 
 only on one side, cell-level diffs). Efficiency: code-job wall time per run from `run.json`;
 Cowork wall time from file mtimes (`_scratch_run<MMDD>/marker` to its `NOTES.md`); Cowork model
 cost from the Claude usage page (not on disk). Decision is Bill's at the end of the week.
+
+Baseline note: on 2026-11-28 Bill asked for the shared helpers to be repaired on disk (working
+Dutchie hashes and query shapes, the RISE lineage rule and pacing), because the Cowork agents had
+been re-deriving those fixes in-page every night since 11-20. Cowork runs from 11-29 onward are
+therefore steady-state; the 11-20..11-28 runs carried that repair cost. The helper files are not
+tracked by git; `stage.sh` copies them to the mini.
