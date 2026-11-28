@@ -62,3 +62,16 @@ describe('handleMarketRequest', () => {
     expect((await handleMarketRequest(bad, m.db, m.subscribe, m.ctx)).status).toBe(422);
   });
 });
+
+import { requestNoticeText } from '../src/market.js';
+describe('requestNoticeText', () => {
+  it('names the market, role, store and contact so Bill can act from the email alone', () => {
+    const t = requestNoticeText({ email: 'x@y.com', role: 'budtender', city: 'Bonita Springs', state: 'FL', marketKey: 'fl-bonita-springs',
+      dispensary: 'RISE', menuUrl: null, source: 'strain-finder' }, 'https://420blazin.com/strain-finder');
+    expect(t).toContain('Bonita Springs, FL (fl-bonita-springs)');
+    expect(t).toContain('Role: budtender');
+    expect(t).toContain('Dispensary: RISE');
+    expect(t).toContain('Email: x@y.com');
+    expect(t).toContain('market_requests');
+  });
+});

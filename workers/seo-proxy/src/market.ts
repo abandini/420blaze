@@ -57,11 +57,42 @@ export function parseMarketRequest(data: Record<string, unknown>): { ok: true; r
   return { ok: true, req: { email, role, city, state, marketKey: marketKey(city, state), dispensary, menuUrl, source } };
 }
 
+/** The note Bill gets at hello@420blazin.com for every request (plain text; nothing to render). */
+export function requestNoticeText(r: MarketRequest, referrer: string): string {
+  const lines = [
+    `New Strain Finder market request: ${r.city}, ${r.state} (${r.marketKey})`,
+    `Role: ${r.role}`,
+    `Dispensary: ${r.dispensary || '-'}`,
+    `Menu URL: ${r.menuUrl || '-'}`,
+    `Email: ${r.email || '- (none left)'}`,
+    `Source: ${r.source}   Page: ${referrer || '-'}`,
+    '',
+    'All requests: cd workers/seo-proxy && npx wrangler d1 execute affiliate-analytics --remote --command "SELECT created_at, city, state, role, dispensary, email FROM market_requests ORDER BY id DESC LIMIT 50"',
+    'Status board the visitor sees: data/markets.json',
+  ];
+  return lines.join('\n');
+}
+
+async function notifyBill(apiKey: string, r: MarketRequest, referrer: string): Promise<void> {
+  await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: { 'Authorization': `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      from: 'Strain Finder <news@420blazin.com>',
+      to: ['hello@420blazin.com'],
+      reply_to: r.email || undefined,
+      subject: `Market request: ${r.city}, ${r.state}${r.role !== 'consumer' ? ` (${r.role})` : ''}`,
+      text: requestNoticeText(r, referrer),
+    }),
+  });
+}
+
 export async function handleMarketRequest(
   request: Request,
   db: D1Database,
   subscribe: (email: string, source: string) => Promise<void>,
   ctx: { waitUntil(p: Promise<unknown>): void },
+  resendKey?: string,
 ): Promise<Response> {
   if (request.method !== 'POST') return json({ ok: false, error: 'method' }, 405);
 
@@ -90,6 +121,9 @@ export async function handleMarketRequest(
       ).bind(r.email, r.role, r.city, r.state, r.marketKey, r.dispensary, r.menuUrl, r.source, referrer, userAgent).run();
       if (r.email) await subscribe(r.email, `market-${r.marketKey}`.slice(0, 64));
     } catch { /* capture must never throw to the visitor */ }
+    // Tell Bill. hello@420blazin.com forwards to his inbox (Cloudflare Email Routing, 2026-11-28).
+    // Independent of the insert so a mail hiccup never loses the row, and vice versa.
+    if (resendKey) { try { await notifyBill(resendKey, r, referrer); } catch { /* best effort */ } }
   })());
 
   return json({ ok: true, market: r.marketKey });

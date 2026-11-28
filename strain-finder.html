@@ -1057,7 +1057,7 @@
         var chips=groups[s].map(function(x){var med=x.medical?' <span title="Medical-only market: a state medical card is required to buy" style="font-size:0.68rem;font-weight:800;letter-spacing:.04em;padding:1px 5px;border-radius:6px;background:rgba(0,0,0,.08);">MMJ</span>':"";return '<button onclick="pickDisp(\''+x.key+'\')" title="'+esc(x.location)+(x.medical?" — medical card required":"")+'" style="'+dispBtnStyle(x.key,x.color||"#777")+'">'+esc(x.label)+' ('+esc(x.count)+')'+med+'</button>';}).join("");
         return '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">'+head+chips+'</div>';
       }).join("");
-      bar.innerHTML='<div style="display:flex;flex-direction:column;gap:8px;align-items:flex-start;">'+h+'</div>';
+      bar.innerHTML='<div style="display:flex;flex-direction:column;gap:8px;align-items:flex-start;">'+h+'<a href="#nextMarket" onclick="try{posthog&&posthog.capture(\'market_suggest_click\',{from:\'storebar\'});}catch(e){}" style="padding:7px 13px;border-radius:999px;border:2px dashed #1a8754;color:#1a8754;font-weight:800;font-size:0.78rem;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;background:#f4fbf5;">+ Don&rsquo;t see your city? Suggest it</a></div>';
     }
     // ---- share prompt (shown after the first real interaction, never on load) ----
     var interacted=false;
@@ -1120,7 +1120,7 @@
         if(introEl&&DISPENSARIES.length){
           var names=DISPENSARIES.map(function(x){return "<strong>"+esc(x.label)+"</strong> ("+esc(x.location)+")";});
           var joined=names.length>1?names.slice(0,-1).join(", ")+" and "+names[names.length-1]:names[0];
-          introEl.innerHTML="Currently tracking "+joined+".";
+          introEl.innerHTML="Currently tracking "+joined+". <a href=\"#nextMarket\" style=\"color:#1a8754;font-weight:700;\" onclick=\"try{posthog&&posthog.capture('market_suggest_click',{from:'intro'});}catch(e){}\">Don&rsquo;t see your city? Suggest it.</a>";
         }
         // disclaimer copy follows the data: state list, store list, medical-only note
         (function(){

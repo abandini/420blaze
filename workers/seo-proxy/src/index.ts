@@ -92,7 +92,7 @@ export default {
           body: JSON.stringify({ email, source }),
         });
         await handleSubscribe(req, env.AFFILIATE_DB, env.RESEND_API_KEY, { waitUntil: (p: Promise<unknown>) => ctx.waitUntil(p) });
-      }, ctx);
+      }, ctx, env.RESEND_API_KEY);
     }
 
     // Affiliate redirects — must be before origin fetch
