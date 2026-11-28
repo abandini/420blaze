@@ -743,6 +743,16 @@
     <div id="realResult"></div>
   </div>
 
+  <!-- Share prompt: appears only after the visitor has done something (picked a mood, typed a strain, changed a filter or store) -->
+  <div id="sharePrompt" style="display:none;margin:18px 0 0;padding:12px 14px;border:1px solid #cfe3d3;border-radius:10px;background:#f4fbf5;font-size:0.93rem;">
+    <strong id="shareLead">Know someone who'd want these?</strong> <span id="shareSub">Share this terpene-matched list.</span>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center;">
+      <button type="button" onclick="shareDecoder('copy')" style="padding:7px 12px;border-radius:8px;border:1px solid var(--g);background:#fff;color:var(--gd);font-weight:700;cursor:pointer;">Copy link</button>
+      <button type="button" id="shareNative" onclick="shareDecoder('native')" style="display:none;padding:7px 12px;border-radius:8px;border:0;background:var(--g);color:#fff;font-weight:700;cursor:pointer;">Share&hellip;</button>
+      <span id="shareMsg" class="note" aria-live="polite"></span>
+    </div>
+  </div>
+
   <p class="note" id="footnote" style="margin-top:30px;"></p>
 </div>
 
@@ -976,6 +986,7 @@ function syncURL(){
       const q=(document.getElementById("strainPick")||{}).value;
       const am=MOODS.find(m=>{const el=document.getElementById("m-"+m.id);return el&&el.classList.contains("active");});
       if(q&&q.trim())p.set("q",q.trim()); else if(am)p.set("mood",am.id);
+      if(matchStore!=="all")p.set("ms",matchStore);
     } else {
       if(realFilter.extract!=="real")p.set("x",realFilter.extract);
       if(realFilter.mood!=="all")p.set("fx",realFilter.mood);
@@ -987,6 +998,36 @@ function syncURL(){
     const qs=p.toString();
     history.replaceState(null,"",qs?("?"+qs):location.pathname);
   }catch(e){}
+  showSharePrompt();
+}
+// ---- share prompt (shown after the first real interaction, never on load) ----
+let interacted=false;
+["tab-match","tab-real","panel-match","panel-real"].forEach(id=>{const el=document.getElementById(id);if(!el)return;
+  ["click","input","change"].forEach(ev=>el.addEventListener(ev,()=>{interacted=true;},true));});
+function shareUrl(){return location.origin+"/edibles"+location.search;}
+function showSharePrompt(){
+  if(!interacted)return;const el=document.getElementById("sharePrompt");if(!el)return;
+  const lead=document.getElementById("shareLead"),sub=document.getElementById("shareSub");
+  let L="Know someone who'd want these?",S="Share this terpene-matched list.";
+  if(curTab==="match"){
+    const q=((document.getElementById("strainPick")||{}).value||"").trim();
+    const am=MOODS.find(m=>{const e=document.getElementById("m-"+m.id);return e&&e.classList.contains("active");});
+    const at=matchStore!=="all"?" at "+storeLabel(matchStore):"";
+    if(q){L="Know someone who loves "+q+"?";S="This link opens the edibles closest to it by terpene"+at+".";}
+    else if(am){L="Know someone who wants a "+am.label.toLowerCase()+" edible?";S="This link opens the same terpene-matched picks"+at+".";}
+  } else {
+    if(realFilter.store!=="all"){L="Know someone shopping at "+storeLabel(realFilter.store)+"?";S="This link opens their full-spectrum shelf, filtered the same way.";}
+    else{L="Know someone skipping distillate?";S="Share this filtered full-spectrum list.";}
+  }
+  lead.textContent=L;sub.textContent=S;
+  if(navigator.share)document.getElementById("shareNative").style.display="";
+  el.style.display="";
+}
+function shareDecoder(how){
+  const url=shareUrl(),msg=document.getElementById("shareMsg");
+  try{posthog&&posthog.capture("edible_share_click",{how:how,tab:curTab,url:url});}catch(e){}
+  if(how==="native"&&navigator.share){navigator.share({title:"Edible Decoder — edibles matched by terpene",url:url}).catch(function(){});return;}
+  (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(function(){msg.textContent="Link copied.";},function(){msg.textContent=url;});
 }
 function restoreURL(){
   const p=new URLSearchParams(location.search);
@@ -996,6 +1037,7 @@ function restoreURL(){
   if(p.get("st"))realFilter.state=p.get("st");
   if(p.get("store"))realFilter.store=p.get("store");
   if(p.get("adv"))realFilter.adv=true;
+  if(p.get("ms")&&STORES[p.get("ms")]){matchStore=p.get("ms");const ms=document.getElementById("matchStore");if(ms)ms.value=matchStore;}
   const q=p.get("q"), mood=p.get("mood");
   if(q){document.getElementById("strainPick").value=q;matchStrain(q);}
   else pickMood(mood&&MOODS.some(m=>m.id===mood)?mood:"calm");
