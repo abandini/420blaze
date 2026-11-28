@@ -42,6 +42,11 @@ if [ -f data/.refresh-hold ]; then
   exit 0
 fi
 
+# Stale fallback (2026-11-28): a workbook the Cowork tasks have not refreshed in 48 h is replaced
+# by the Mac mini code job's fresher copy (scripts/sync-mini-workbooks.sh). Recent Cowork output is
+# never touched. Never fatal: an unreachable mini just leaves things as they are. SYNC_MINI=0 disables.
+if [ "${SYNC_MINI:-1}" = 1 ]; then bash scripts/sync-mini-workbooks.sh >>"$LOG" 2>&1 || log "sync-mini-workbooks returned $? (non-fatal)"; fi
+
 # Rebuild. Flower FIRST: edibles inherit terpene profiles from the flower feed.
 if ! "$PY" scripts/build-strain-data.py >>"$LOG" 2>&1; then log "flower build FAILED"; exit 1; fi
 if ! "$PY" scripts/build-edible-data.py  >>"$LOG" 2>&1; then log "edibles build FAILED"; exit 1; fi
