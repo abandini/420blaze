@@ -8,6 +8,7 @@ import { handleSubscribe, handleConfirm, handleUnsubscribe } from './subscribe.j
 import { handleMarketRequest } from './market.js';
 import { handlePostHogProxy, isIngestPath } from './posthog.js';
 import { seoFileRequest, shapeSeoFileResponse } from './seo-files.js';
+import { shortLinkResponse } from './shortlinks.js';
 
 interface Env {
   BEAST_SEO: KVNamespace;
@@ -67,6 +68,9 @@ export default {
     if (seoFile) {
       return shapeSeoFileResponse(await fetch(seoFile), url.pathname);
     }
+    // Printed short paths (business cards): /qr, /book, /card — see shortlinks.ts
+    const short = shortLinkResponse(url.pathname);
+    if (short) return short;
 
     // Email capture + double-opt-in lifecycle — before origin fetch (Pages has no such routes)
     if (url.pathname === '/subscribe') {

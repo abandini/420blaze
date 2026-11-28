@@ -1,0 +1,23 @@
+# 420Blazin business card
+
+Print-ready files for a standard US business card, built 2026-11-28.
+
+| file | what |
+|---|---|
+| `420blazin-business-card-print.pdf` | 2 pages (front, back), **3.75 × 2.25 in including 0.125 in bleed** on every side; trim is 3.5 × 2 in. Text sits 0.125 in inside the trim (0.25 in from the page edge). Backgrounds print to the edge. |
+| `card-front-300dpi.png`, `card-back-300dpi.png` | 1125 × 675 px previews at 300 dpi, same size as the PDF pages. |
+| `card.html` + `render.mjs` | the source; `node docs/print/business-card/render.mjs` re-renders everything. |
+| `qr-strain-finder.png` | the QR module (25 × 25, error level M). Payload `https://420blazin.com/qr`, verified with zbarimg on the rendered PNG and PDF. |
+
+Printer notes: upload the PDF as "with bleed, 0.125 in". Colours are RGB; the printer's CMYK
+conversion is fine for these (deep green #0d3320, cream #fbf7ee, amber #ffb347, leaf green #63d471).
+The QR is dark green on white at 1.1 in, scannable from a phone at arm's length. Ask for a matte or
+uncoated finish so the QR does not glare.
+
+Short links on the card (served by the seo-proxy worker, `workers/seo-proxy/src/shortlinks.ts`):
+`420blazin.com/qr` → Strain Finder (tagged `utm_source=card`), `420blazin.com/book` → the book on
+Amazon, `420blazin.com/card` → home. Never remove a path that has been printed.
+
+The email on the front is `hello@420blazin.com`. As of 2026-11-28 the domain has **no MX record**,
+so that address receives nothing until Cloudflare Email Routing is switched on for the zone and
+`hello@` is routed to an inbox Bill checks.
