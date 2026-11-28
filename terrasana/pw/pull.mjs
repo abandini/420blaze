@@ -253,10 +253,11 @@ async function riseEdiblesStore(s) {
         try {
           const CATS = ["hybrid", "indica", "sativa", "cbd"], RT = ["edible", "tincture"];
           const subs = window.RVALS("brand_subtype"), brands = window.RVALS("brand");
-          for (const c of CATS) for (const s of subs) await window.RQUERY([["category", c], ["brand_subtype", s]]);
-          const target = window.PW_TARGET || 0;
-          if (window.RCOUNT() < target) for (const b of brands) { if (window.RCOUNT() >= target) break; for (const s of subs) await window.RQUERY([["brand", b], ["brand_subtype", s]]); }
-          if (window.RCOUNT() < target) for (const rt of RT) for (const b of brands) for (const c of CATS) { if (window.RCOUNT() >= target) break; await window.RQUERY([["root_types", rt], ["brand", b], ["category", c]]); }
+          const target = window.PW_TARGET || 0, deadline = Date.now() + (window.PW_SAT_MS || 3 * 60 * 1000);
+          const more = () => window.RCOUNT() < target && Date.now() < deadline;   // time-boxed: a few rows are not worth 15 minutes
+          for (const c of CATS) for (const s of subs) { if (!more()) break; await window.RQUERY([["category", c], ["brand_subtype", s]]); }
+          for (const rt of RT) for (const b of brands) for (const c of CATS) { if (!more()) break; await window.RQUERY([["root_types", rt], ["brand", b], ["category", c]]); }
+          for (const b of brands) for (const s of subs) { if (!more()) break; await window.RQUERY([["brand", b], ["brand_subtype", s]]); }
         } catch (e) { window.RPHASE = "EX " + String(e).slice(0, 80); }
         window.RPHASE = "complete"; window.RDONE = true; })(); });
       const rep2 = await pollUntil(page, () => window.REPORT(), null, /done true/, STORE_TIMEOUT);

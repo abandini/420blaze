@@ -65,6 +65,10 @@ list-only fills, warnings; per page: PQNF count, POSTs, hash fixes; builder exit
 - `_build_story.py` carries hard-coded Notes totals (223/226, 10/10); the true counts are in run.json.
 - Intermediates of every store in scope are deleted before the pull, so a failed store can never be
   rebuilt from a stale file stamped with today's date.
+- RISE edibles: the LEAN enumeration lands 3 short of the menu's own "Showing N" (51 vs 54 on
+  2026-11-28); a 23-minute saturation pass on the mini found nothing more, so the pass is now
+  capped at 3 minutes and the shortfall is reported as a WARN. The Cowork run of the same morning
+  reported 56. Worth a look if the gap grows.
 - If Dutchie rotates a hash, the overlay recovers the query text from the storefront chunk and
   registers it by POST; `run.json` → `transport[].hashFixes` records the change. If the storefront
   moves the text, that is the repair path for a human or a Claude session.
