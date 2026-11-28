@@ -9,7 +9,11 @@ Print-ready files for a standard US business card, built 2026-11-28.
 | `card.html` + `render.mjs` | the source; `node docs/print/business-card/render.mjs` re-renders everything. |
 | `qr-strain-finder.png` | the QR module (25 × 25, error level M). Payload `https://420blazin.com/qr`, verified with zbarimg on the rendered PNG and PDF. |
 
-Printer notes: upload the PDF as "with bleed, 0.125 in". Colours are RGB; the printer's CMYK
+Moo variant (ordered 2026-11-28, 100 cards, Original paper, matte): Moo's Standard artwork is 3.66 × 2.16 in
+(0.08 in bleed, safe area 3.34 × 1.84), so `card-moo.html` + `render-moo.mjs` produce `420blazin-business-card-moo.pdf`
+and the single-page `moo-front.pdf` / `moo-back.pdf` that Moo's uploader takes one side at a time. Same trim, same insets.
+
+Printer notes (generic 0.125 in bleed PDF): upload the PDF as "with bleed, 0.125 in". Colours are RGB; the printer's CMYK
 conversion is fine for these (deep green #0d3320, cream #fbf7ee, amber #ffb347, leaf green #63d471).
 The QR is dark green on white at 1.1 in, scannable from a phone at arm's length. Ask for a matte or
 uncoated finish so the QR does not glare.

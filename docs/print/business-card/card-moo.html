@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>420Blazin business card (MOO artwork size)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* Trim 3.5 x 2 in, 0.125 in bleed on every side => page 3.75 x 2.25 in. Keep text 0.25 in from the page edge. */
+  @page { size: 3.66in 2.16in; margin: 0; }
+  html, body { margin: 0; padding: 0; background: #888; }
+  .card { width: 3.66in; height: 2.16in; position: relative; overflow: hidden; page-break-after: always; box-sizing: border-box;
+          font-family: Inter, "Helvetica Neue", Arial, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .card:last-child { page-break-after: auto; }
+  .safe { position: absolute; inset: 0.205in; }
+  /* ---------- front ---------- */
+  .front { background: #0d3320; color: #f4f1e8; }
+  .front .glow { position: absolute; width: 3.2in; height: 3.2in; right: -1.5in; top: -1.6in; border-radius: 50%;
+                 background: radial-gradient(closest-side, rgba(255,179,71,0.28), rgba(255,179,71,0) 70%); }
+  .front .leaf { position: absolute; left: 0.205in; top: 0.225in; width: 0.62in; height: 0.62in; filter: drop-shadow(0 0 6px rgba(99,212,113,0.45)); }
+  .front .mark { position: absolute; left: 0.935in; top: 0.255in; font-family: Righteous, Inter, sans-serif; font-size: 25pt; letter-spacing: 0.2px; line-height: 1; color: #f4f1e8; }
+  .front .mark .g { color: #63d471; }
+  .front .tag { position: absolute; left: 0.935in; top: 0.675in; font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 10.5pt; color: #ffb347; letter-spacing: 0.1px; }
+  .front .line { position: absolute; left: 0.205in; right: 0.205in; top: 1.13in; height: 1px; background: rgba(244,241,232,0.18); }
+  .front .items { position: absolute; left: 0.205in; right: 0.205in; top: 1.21in; font-size: 7.4pt; line-height: 1.42; color: #d9d4c4; }
+  .front .items b { color: #f4f1e8; font-weight: 600; }
+  .front .items .dot { color: #63d471; padding: 0 0.07in; }
+  .front .url { position: absolute; left: 0.205in; bottom: 0.205in; font-size: 8.6pt; font-weight: 600; letter-spacing: 0.4px; color: #63d471; }
+  .front .mail { position: absolute; right: 0.205in; bottom: 0.205in; font-size: 7.6pt; color: #d9d4c4; }
+  /* ---------- back ---------- */
+  .back { background: #fbf7ee; color: #1d2a22; }
+  .back .qr { position: absolute; left: 0.205in; top: 0.205in; width: 1.22in; height: 1.22in; background: #fff; padding: 0.06in; box-sizing: border-box; border: 1px solid #d8d2c2; }
+  .back .qr img { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+  .back .scan { position: absolute; left: 0.205in; top: 1.53in; width: 1.32in; font-size: 6.5pt; line-height: 1.35; color: #4b5a50; }
+  .back .scan b { color: #0d3320; font-weight: 600; }
+  .back .col { position: absolute; left: 1.66in; right: 0.205in; top: 0.205in; }
+  .back h2 { margin: 0 0 0.03in; font-family: Righteous, Inter, sans-serif; font-weight: 400; font-size: 10.6pt; white-space: nowrap; line-height: 1.1; color: #0d3320; }
+  .back h2 .g { color: #2e9e4a; }
+  .back .sub { margin: 0 0 0.08in; font-family: Georgia, serif; font-style: italic; font-size: 6.9pt; line-height: 1.3; color: #6a5a2a; }
+  .back .row { margin-bottom: 0.05in; font-size: 6.7pt; line-height: 1.32; color: #3b473f; }
+  .back .row .k { display: inline; font-size: 7pt; font-weight: 600; color: #0d3320; }
+  .back .row .v { display: inline; }
+  .back .row .v .u { color: #0d3320; font-weight: 600; white-space: nowrap; }
+  .back .mail { position: absolute; left: 0.205in; bottom: 0.205in; font-size: 6.8pt; color: #0d3320; font-weight: 600; }
+  .back .leaf { position: absolute; right: 0.205in; bottom: 0.130in; width: 0.3in; height: 0.3in; opacity: 0.9; }
+</style>
+</head>
+<body>
+
+<section class="card front" id="front">
+  <div class="glow"></div>
+  <img class="leaf" src="../../../images/cannabis-leaf-icon@2x.png" alt="">
+  <div class="mark"><span class="g">420</span>Blazin<span class="g">.com</span></div>
+  <div class="tag">Read the terpenes, not the label.</div>
+  <div class="line"></div>
+  <div class="items">
+    <div><b>Strain Finder</b> &mdash; real dispensary flower, matched by terpene</div>
+    <div><b>Edible Decoder</b> &mdash; the full-spectrum edibles, found</div>
+    <div><b>The book</b> &mdash; <i>WEED: A Senior&rsquo;s Guide</i></div>
+  </div>
+  <div class="url">420BLAZIN.COM</div>
+  <div class="mail">hello@420blazin.com</div>
+</section>
+
+<section class="card back" id="back">
+  <div class="qr"><img src="qr-strain-finder.png" alt="QR code to 420blazin.com/qr"></div>
+  <div class="scan"><b>Scan to hunt terpenes.</b><br>Pick a feeling, get real flower from Ohio, Michigan &amp; SW Florida menus.</div>
+  <div class="col">
+    <h2>Find your strain <span class="g">by terpene</span></h2>
+    <p class="sub">Sleep, calm, laugh, focus, energy, relief &mdash; it&rsquo;s the terpenes, not indica vs. sativa.</p>
+    <div class="row"><span class="k">Strain Finder</span> <span class="v">&mdash; 2,600+ flowers from 23 dispensary menus, refreshed daily. <span class="u">420blazin.com/strain-finder</span></span></div>
+    <div class="row"><span class="k">Edible Decoder</span> <span class="v">&mdash; most edibles are terpene-dead distillate; find the ones that aren&rsquo;t. <span class="u">420blazin.com/edibles</span></span></div>
+    <div class="row"><span class="k">The book</span> <span class="v">&mdash; <i>WEED: A Senior&rsquo;s Guide</i>, cannabis explained clearly for adults 55+. <span class="u">420blazin.com/book</span></span></div>
+  </div>
+</section>
+
+</body>
+</html>
