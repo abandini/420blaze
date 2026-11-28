@@ -1,0 +1,50 @@
+{
+  "_comment": "Store registry for pull.mjs. Keys, ids and output filenames match the builders (_build_grids.py, _build_cleveland.py, _build_monroe.py, _build_swfl.py, _build_edibles.py) and the task prompts. 'expect' = flower count seen on recent Cowork runs (sanity band, not a hard gate).",
+  "dutchie_flower": [
+    { "key": "terra",            "api": "api-3", "id": "6053cb95aa7f8d00d74f2007", "pt": "med", "label": "Terrasana Cleveland",       "expect": 95 },
+    { "key": "klutch",           "api": "api-3", "id": "6776aa154c7151b904d25d4c", "pt": "rec", "label": "Klutch Cleveland",          "expect": 106 },
+    { "key": "botanist_solon",   "api": "api-3", "id": "68532ca58c02f505e251730a", "pt": "rec", "label": "The Botanist Solon",        "expect": 259 },
+    { "key": "landing",          "api": "api-3", "id": "63066d4340c34100baad5eae", "pt": "rec", "label": "The Landing Cleveland",     "expect": 89 },
+    { "key": "amplify",          "api": "api-3", "id": "62e1ba24c0610078ef5091e1", "pt": "rec", "label": "Amplify Cleveland Heights", "expect": 236 },
+    { "key": "forest_lakewood",  "api": "api-3", "id": "67fe6563d65fae21786aab68", "pt": "rec", "label": "The Forest Lakewood",       "expect": 166 },
+    { "key": "roam",             "api": "api-3", "id": "679284f39fa6d350e5625bf6", "pt": "rec", "label": "ROAM Seven Hills",          "expect": 228 },
+    { "key": "ayr_woodmere",     "api": "api-3", "id": "6421c82005094e005b136766", "pt": "rec", "label": "AYR Woodmere",              "expect": 160 },
+    { "key": "urb",              "api": "api-3", "id": "61547dbec0430300bf54f39d", "pt": "rec", "label": "URB Cannabis Monroe",       "expect": 316 },
+    { "key": "joyology",         "api": "api-3", "id": "64386532f0390602d089eeeb", "pt": "rec", "label": "Joyology Monroe",           "expect": 497 },
+    { "key": "puff",             "api": "api-3", "id": "64c7d218337f670009d5a229", "pt": "rec", "label": "PUFF Monroe",               "expect": 426 },
+    { "key": "pure",             "api": "api-3", "id": "63dbcbe5d8ae14003f4a6c20", "pt": "rec", "label": "PURE Monroe",               "expect": 61 },
+    { "key": "dacut",            "api": "api-4", "id": "641cb74c5a50d2006ac57245", "pt": "rec", "label": "DACUT Monroe",              "expect": 415 }
+  ],
+  "dutchie_flower_swfl": [
+    { "key": "ayr_bonita",         "api": "api-3", "id": "6074e3f1f12d9400d23bded1", "pt": "med", "label": "AYR Bonita Springs",       "expect": 68 },
+    { "key": "jungleboys_bonita",  "api": "api-3", "id": "64d3ef5b6d1beb00099c7f8a", "pt": "med", "label": "Jungle Boys Bonita Springs","expect": 61 },
+    { "key": "planet13_bonita",    "api": "api-3", "id": "667b3948cbf457a368d3b2a1", "pt": "med", "label": "Planet 13 Bonita Springs", "expect": 23 },
+    { "key": "planet13_capecoral", "api": "api-3", "id": "667b39b0a92b42ca87fce184", "pt": "med", "label": "Planet 13 Cape Coral",     "expect": 21 },
+    { "key": "cookies_fortmyers",  "api": "api-3", "id": "67366da98578fbbad2f0eb80", "pt": "med", "label": "Cookies Fort Myers",       "expect": 22 },
+    { "key": "ayr_fortmyers",      "api": "api-3", "id": "6074e5f6c2e3a100accf3239", "pt": "med", "label": "AYR Fort Myers",           "expect": 73 },
+    { "key": "ayr_capecoral",      "api": "api-3", "id": "6074e56d9bf22d00ae8f55e4", "pt": "med", "label": "AYR Cape Coral",           "expect": 74 }
+  ],
+  "rise_flower": [
+    { "key": "rise",        "origin": "https://oh.risecannabis.com", "rbase": "/dispensaries/ohio/cleveland-pearl-rd/6013/recreational-menu/", "label": "RISE Cleveland Pearl Rd", "expect": 260 },
+    { "key": "rise_bonita", "origin": "https://risecannabis.com",    "rbase": "/dispensaries/florida/bonita-springs/773/medical-menu/",         "label": "RISE Bonita Springs",     "expect": 68 }
+  ],
+  "dutchie_edibles": [
+    { "key": "terra",           "api": "api-3", "id": "6053cb95aa7f8d00d74f2007", "pt": "med" },
+    { "key": "klutch",          "api": "api-3", "id": "6776aa154c7151b904d25d4c", "pt": "rec" },
+    { "key": "botanist_solon",  "api": "api-3", "id": "68532ca58c02f505e251730a", "pt": "rec" },
+    { "key": "landing",         "api": "api-3", "id": "63066d4340c34100baad5eae", "pt": "rec" },
+    { "key": "amplify",         "api": "api-3", "id": "62e1ba24c0610078ef5091e1", "pt": "rec" },
+    { "key": "forest_lakewood", "api": "api-3", "id": "67fe6563d65fae21786aab68", "pt": "rec" },
+    { "key": "roam",            "api": "api-3", "id": "679284f39fa6d350e5625bf6", "pt": "rec" },
+    { "key": "ayr_woodmere",    "api": "api-3", "id": "6421c82005094e005b136766", "pt": "rec" },
+    { "key": "urb",             "api": "api-3", "id": "61547dbec0430300bf54f39d", "pt": "rec" },
+    { "key": "joyology",        "api": "api-3", "id": "64386532f0390602d089eeeb", "pt": "rec" },
+    { "key": "puff",            "api": "api-3", "id": "64c7d218337f670009d5a229", "pt": "rec" },
+    { "key": "pure",            "api": "api-3", "id": "63dbcbe5d8ae14003f4a6c20", "pt": "rec" },
+    { "key": "dacut",           "api": "api-4", "id": "641cb74c5a50d2006ac57245", "pt": "rec" }
+  ],
+  "rise_edibles": [
+    { "key": "rise", "origin": "https://oh.risecannabis.com", "label": "RISE Cleveland Pearl Rd", "expect": 56 }
+  ],
+  "story": { "script": "_story_pull_2026-11-21.py", "builder": "_build_story.py" }
+}

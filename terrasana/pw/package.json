@@ -1,0 +1,13 @@
+{
+  "name": "420blaze-terrasana-pw",
+  "private": true,
+  "description": "Code-driven dispensary menu pull (Playwright) — side-by-side with the Cowork tasks",
+  "type": "module",
+  "scripts": {
+    "pull": "node pull.mjs",
+    "browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "1.65.1"
+  }
+}

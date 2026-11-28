@@ -1,0 +1,6 @@
+node_modules/
+out/
+profile/
+mini/
+package-lock.json
+__pycache__/

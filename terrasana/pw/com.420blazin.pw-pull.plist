@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Code job for the dispensary menu pulls, on the Mac mini (user auto1), 03:00 local daily —
+  the same hour the Cowork tasks run on the laptop, so both see the same menu state.
+  Install (on the mini, as auto1):
+    cp ~/420blaze-pull/terrasana/pw/com.420blazin.pw-pull.plist ~/Library/LaunchAgents/
+    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.420blazin.pw-pull.plist
+  Run now:  launchctl kickstart -k gui/$(id -u)/com.420blazin.pw-pull
+  Remove:   launchctl bootout gui/$(id -u)/com.420blazin.pw-pull
+  Logs:     ~/420blaze-pull/terrasana/pw/out/run.sh.log and out/<run>/run.log
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.420blazin.pw-pull</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/auto1/420blaze-pull/terrasana/pw/run.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>3</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/Users/auto1/420blaze-pull/terrasana/pw/out/launchd.out.log</string>
+  <key>StandardErrorPath</key><string>/Users/auto1/420blaze-pull/terrasana/pw/out/launchd.err.log</string>
+  <key>RunAtLoad</key><false/>
+</dict>
+</plist>
