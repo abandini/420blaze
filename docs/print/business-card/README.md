@@ -18,6 +18,7 @@ Short links on the card (served by the seo-proxy worker, `workers/seo-proxy/src/
 `420blazin.com/qr` → Strain Finder (tagged `utm_source=card`), `420blazin.com/book` → the book on
 Amazon, `420blazin.com/card` → home. Never remove a path that has been printed.
 
-The email on the front is `hello@420blazin.com`. As of 2026-11-28 the domain has **no MX record**,
-so that address receives nothing until Cloudflare Email Routing is switched on for the zone and
-`hello@` is routed to an inbox Bill checks.
+The email on the front is `hello@420blazin.com`. Since 2026-11-28 it is live: Cloudflare Email
+Routing on the 420blazin.com zone forwards it to Bill's ememetics inbox (route1-3.mx.cloudflare.net,
+SPF include:_spf.mx.cloudflare.net). Outbound newsletter mail still goes out through Resend from
+news@420blazin.com; the two do not interfere.
