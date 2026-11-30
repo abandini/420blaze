@@ -1,19 +1,9 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "note": "Curated 420-adjacent Cleveland shows (jam, Dead, psych, funk/soul, reggae/ska, doom/stoner, conscious hip-hop). Only events verified on a venue/ticketing calendar. Refresh weekly — regenerate this file and the page picks it up automatically; past events auto-hide.",
  "events": [
   {
-   "date": "2026-11-24",
-   "artist": "Blu and Nickelus F. w/ Kipp Stone + Apocalypse Records + Peerless!",
-   "venue": "Grog Shop, Cleveland Heights",
-   "time": "Doors 7:00 PM · Show 8:00 PM",
-   "price": "$20 adv / $25 dos",
-   "genre": "Conscious / Underground Hip-Hop",
-   "vibe": 4,
-   "url": "https://grogshop.gs/tm-event/blu-and-nickelus-f-w-kipp-stone-apocalyps-records-peerless/"
-  },
-  {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "artist": "Wednesday Night Jam (host band + open jam)",
    "venue": "Backstage Bar, Cleveland (West Park)",
    "time": "Every Wed · Host band 8:00 PM, open jam after",
@@ -24,7 +14,7 @@
    "url": "https://www.backstagebarcleveland.com/calendar.php"
   },
   {
-   "date": "2026-11-25",
+   "date": "2026-12-02",
    "artist": "Wednesday Open Mic & Jam",
    "venue": "CODA, Tremont (Cleveland)",
    "time": "Every Wed · Doors 7:30 PM",
@@ -33,26 +23,6 @@
    "vibe": 4,
    "recurs": "weekly",
    "url": "https://danteboccuzzi.com/coda/"
-  },
-  {
-   "date": "2026-11-27",
-   "artist": "Revival ABB (Allman Brothers tribute)",
-   "venue": "Beachland Ballroom, Cleveland",
-   "time": "Doors 7:00 PM · Show 8:00 PM",
-   "price": "$26",
-   "genre": "Southern Rock / Jam Tribute",
-   "vibe": 4,
-   "url": "https://www.beachlandballroom.com/shows/revival-abb-27-nov"
-  },
-  {
-   "date": "2026-11-28",
-   "artist": "Voodoo Glow Skulls + Koffin Kats + The Raging Nathans + Sabon",
-   "venue": "Grog Shop, Cleveland Heights",
-   "time": "Doors 7:00 PM · Show 8:00 PM",
-   "price": "$25 adv / $30 dos",
-   "genre": "Ska-Punk",
-   "vibe": 3,
-   "url": "https://grogshop.gs/tm-event/voodoo-glow-skulls-koffin-kats-the-raging-nathans/"
   },
   {
    "date": "2026-12-03",
@@ -105,26 +75,6 @@
    "url": "https://mahalls20lanes.com/listing/jeff-the-brotherhood/"
   },
   {
-   "date": "2026-12-12",
-   "artist": "Sue Foley x GA-20",
-   "venue": "Beachland Ballroom, Cleveland",
-   "time": "Doors 7:00 PM · Show 8:00 PM",
-   "price": "$37–$52",
-   "genre": "Blues / Soul-Blues",
-   "vibe": 3,
-   "url": "https://www.beachlandballroom.com/shows/sue-foley-x-ga-20-12-dec"
-  },
-  {
-   "date": "2026-12-16",
-   "artist": "Ripe + Window Dogs",
-   "venue": "The Roxy at Mahall's, Lakewood",
-   "time": "Doors 7:00 PM",
-   "price": "From $26.50",
-   "genre": "Funk / Pop-Rock",
-   "vibe": 3,
-   "url": "https://mahalls20lanes.com/listing/ripe/"
-  },
-  {
    "date": "2026-12-17",
    "artist": "Mustard Plug's Annual Ska-liday Show + MU330 + The Doomstompers + Sabon",
    "venue": "Grog Shop, Cleveland Heights",
@@ -165,6 +115,16 @@
    "url": "https://www.beachlandballroom.com/shows/into-the-blue-grateful-dead-revival-30-dec"
   },
   {
+   "date": "2026-12-30",
+   "artist": "Reggae New Years Eve Eve with Shākē Ground + Jah Messengers",
+   "venue": "Grog Shop, Cleveland Heights",
+   "time": "Doors 7:00 PM · Show 8:00 PM",
+   "price": "",
+   "genre": "Reggae",
+   "vibe": 5,
+   "url": "https://grogshop.gs/tm-event/reggae-new-years-eve-eve-with-shake-ground-and-jah-messengers/"
+  },
+  {
    "date": "2026-12-31",
    "artist": "Little Stranger: A Broken Hearted New Years Eve + Jarv + Damn Skippy + Loser Chris + Nahte",
    "venue": "Agora Theatre, Cleveland",
@@ -185,6 +145,16 @@
    "url": "https://www.agoracleveland.com/events/detail?event_id=1600577"
   },
   {
+   "date": "2027-01-02",
+   "artist": "Annual FREE WEEKEND w/ Axioma + Slow Wake + Irewyrm + Nights Like Knives",
+   "venue": "Grog Shop, Cleveland Heights",
+   "time": "Doors 7:00 PM · Show 8:00 PM",
+   "price": "Free",
+   "genre": "Doom / Heavy",
+   "vibe": 3,
+   "url": "https://grogshop.gs/tm-event/annual-free-weekend-w-axioma-slow-wake-irewyrm-nights-like-knives/"
+  },
+  {
    "date": "2027-01-15",
    "artist": "Houseplant + Jaluski",
    "venue": "Beachland Tavern, Cleveland",
@@ -203,6 +173,26 @@
    "genre": "Jam / Funk-Rock",
    "vibe": 5,
    "url": "https://www.beachlandballroom.com/shows/the-werks-16-jan"
+  },
+  {
+   "date": "2027-01-26",
+   "artist": "Yonder Mountain String Band",
+   "venue": "Beachland Ballroom, Cleveland",
+   "time": "Doors 7:00 PM · Show 8:00 PM",
+   "price": "",
+   "genre": "Jamgrass",
+   "vibe": 5,
+   "url": "https://www.beachlandballroom.com/shows/yonder-mountain-string-band-26-jan"
+  },
+  {
+   "date": "2027-01-29",
+   "artist": "Dupree's Dead Band (Grateful Dead tribute)",
+   "venue": "Beachland Ballroom, Cleveland",
+   "time": "Doors 7:00 PM · Show 8:00 PM",
+   "price": "",
+   "genre": "Grateful Dead / Jam Tribute",
+   "vibe": 5,
+   "url": "https://www.beachlandballroom.com/shows/dupree-s-dead-band-29-jan"
   }
  ],
  "venues": [
