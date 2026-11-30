@@ -1,6 +1,6 @@
 {
-  "updated": "2026-10-12",
-  "note": "Monthly refresh (2026-10-12): 5 tracks swapped per playlist. Track order mirrors the live Spotify playlists; new adds sit at the end of each list. Local bench retained on every list (Fistula, Slow Wake, Carlos Jones & the P.L.U.S. Band, Higher Nation, Tropidelic, Kash'd Out, Apostle Jones, Da Land Brass Band, Floco Torres, Mourning [A] BLKstar, Emily Keener, Uno Lady, Marcus Alan Ward, Oregon Space Trail of Doom, Surprise Chef) plus calendar acts SLIFT/Rhododendron, White Denim, Traps PS and Cortex/Adrian Younge.",
+  "updated": "2026-11-30",
+  "note": "Monthly refresh (2026-11-30): 5 tracks swapped per playlist. Track order mirrors the live Spotify playlists; new adds sit at the end of each list. New calendar tie-ins: King Buffalo + DOOM GONG (Roxy at Mahall's 12/5), Mustard Plug/MU330/The Doomstompers (Ska-liday, Grog Shop 12/17), The Werks (Beachland 1/16), Houseplant (Beachland Tavern 1/15), Jarrod Walker (Beachland 12/18), Grateful Dead (Dead tribute nights) and Pink Floyd (Animals at 50, Agora 1/2). Local bench retained on every list (Fistula, Slow Wake, Carlos Jones & the P.L.U.S. Band, Higher Nation, Tropidelic, Kash'd Out, Apostle Jones, Da Land Brass Band, Floco Torres, Mourning [A] BLKstar, Emily Keener, Uno Lady, Marcus Alan Ward, Oregon Space Trail of Doom, Surprise Chef, Traps PS).",
   "playlists": [
     {
       "key": "couch-lock",
@@ -62,28 +62,12 @@
           "title": "Sleepy Silver Door"
         },
         {
-          "artist": "OM",
-          "title": "Bhima's Theme"
-        },
-        {
-          "artist": "Earth",
-          "title": "Ouroboros Is Broken"
-        },
-        {
-          "artist": "Dorthia Cottrell",
-          "title": "Harvester"
-        },
-        {
           "artist": "The Congos",
           "title": "Fisherman"
         },
         {
           "artist": "Sleep",
           "title": "Dragonaut"
-        },
-        {
-          "artist": "Mazzy Star",
-          "title": "Fade Into You"
         },
         {
           "artist": "Red House Painters",
@@ -102,10 +86,6 @@
           "title": "Gemini"
         },
         {
-          "artist": "Acid King",
-          "title": "Electric Machine"
-        },
-        {
           "artist": "Sleep",
           "title": "Holy Mountain"
         },
@@ -116,6 +96,26 @@
         {
           "artist": "Khruangbin",
           "title": "Maria También"
+        },
+        {
+          "artist": "King Tubby, Augustus Pablo",
+          "title": "Keep on Dubbing"
+        },
+        {
+          "artist": "Codeine",
+          "title": "D"
+        },
+        {
+          "artist": "King Buffalo",
+          "title": "Longing to Be the Mountain"
+        },
+        {
+          "artist": "DOOM GONG",
+          "title": "Still Hoverin'"
+        },
+        {
+          "artist": "Boris",
+          "title": "Farewell"
         }
       ]
     },
@@ -191,16 +191,8 @@
           "title": "Married Girl"
         },
         {
-          "artist": "Pigeons Playing Ping Pong",
-          "title": "Horizon"
-        },
-        {
           "artist": "Floco Torres",
           "title": "Crater Lake"
-        },
-        {
-          "artist": "The Holdup",
-          "title": "Stay Gold"
         },
         {
           "artist": "White Denim",
@@ -211,20 +203,8 @@
           "title": "Israelites"
         },
         {
-          "artist": "Jimmy Cliff",
-          "title": "You Can Get It If You Really Want"
-        },
-        {
-          "artist": "Vulfpeck",
-          "title": "1612"
-        },
-        {
           "artist": "Lettuce",
           "title": "Express Yourself"
-        },
-        {
-          "artist": "Bill Withers",
-          "title": "Lovely Day - Remastered"
         },
         {
           "artist": "Average White Band",
@@ -241,6 +221,26 @@
         {
           "artist": "Tower Of Power",
           "title": "What Is Hip?"
+        },
+        {
+          "artist": "The Skatalites",
+          "title": "Guns Of Navarone"
+        },
+        {
+          "artist": "MU330",
+          "title": "Hoosier Love"
+        },
+        {
+          "artist": "Mustard Plug",
+          "title": "Mr. Smiley"
+        },
+        {
+          "artist": "THE DOOMSTOMPERS",
+          "title": "Irish Goodbye"
+        },
+        {
+          "artist": "The Werks",
+          "title": "Duck Farm"
         }
       ]
     },
@@ -336,28 +336,28 @@
           "title": "Heaven or Las Vegas"
         },
         {
-          "artist": "Iron & Wine",
-          "title": "Naked as We Came"
-        },
-        {
-          "artist": "Sade",
-          "title": "By Your Side"
-        },
-        {
-          "artist": "Beach House",
-          "title": "Space Song"
-        },
-        {
           "artist": "Nick Drake",
           "title": "Northern Sky"
         },
         {
-          "artist": "Fleet Foxes",
-          "title": "Blue Ridge Mountains"
+          "artist": "Linda Perhacs",
+          "title": "Parallelograms"
         },
         {
-          "artist": "Brian Eno",
-          "title": "An Ending (Ascent) - Remastered 2019"
+          "artist": "Houseplant",
+          "title": "Sleep Song"
+        },
+        {
+          "artist": "Jarrod Walker",
+          "title": "West Dakota Rose"
+        },
+        {
+          "artist": "Cassandra Jenkins",
+          "title": "Hard Drive"
+        },
+        {
+          "artist": "Grateful Dead",
+          "title": "Ripple"
         }
       ]
     },
@@ -433,14 +433,6 @@
           "title": "Yègellé Tezeta"
         },
         {
-          "artist": "Thee Oh Sees",
-          "title": "The Dream"
-        },
-        {
-          "artist": "La Düsseldorf",
-          "title": "Silver Cloud"
-        },
-        {
           "artist": "Traps PS",
           "title": "Industrial Language"
         },
@@ -453,20 +445,8 @@
           "title": "Ala Vida"
         },
         {
-          "artist": "Mogwai",
-          "title": "Auto Rock"
-        },
-        {
-          "artist": "Explosions In The Sky",
-          "title": "Your Hand in Mine"
-        },
-        {
           "artist": "Herbie Hancock",
           "title": "Chameleon"
-        },
-        {
-          "artist": "Jaga Jazzist",
-          "title": "Oslo Skyline"
         },
         {
           "artist": "Boards of Canada",
@@ -475,6 +455,26 @@
         {
           "artist": "Tortoise",
           "title": "Djed"
+        },
+        {
+          "artist": "Cluster",
+          "title": "Hollywood"
+        },
+        {
+          "artist": "Glass Beams",
+          "title": "Mirage"
+        },
+        {
+          "artist": "BADBADNOTGOOD",
+          "title": "Can't Leave the Night"
+        },
+        {
+          "artist": "Grails",
+          "title": "Future Primitive"
+        },
+        {
+          "artist": "Pink Floyd",
+          "title": "One of These Days"
         }
       ]
     }
