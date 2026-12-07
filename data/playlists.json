@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "note": "Monthly refresh (2026-12-04): 5 tracks swapped per playlist. Track order mirrors the live Spotify playlists; new adds sit at the end of each list. New calendar tie-ins: Axioma (FREE WEEKEND w/ Slow Wake 1/2), JEFF The Brotherhood (Mahall's 12/10), Little Stranger (NYE 12/31), Yonder Mountain String Band (1/26). Local bench retained on every list (Fistula, Slow Wake, Axioma, Carlos Jones & the P.L.U.S. Band, Higher Nation, Tropidelic, Kash'd Out, Apostle Jones, Da Land Brass Band, Floco Torres, Mourning [A] BLKstar, Emily Keener, Uno Lady, Marcus Alan Ward, Oregon Space Trail of Doom, Traps PS).",
+  "updated": "2026-12-07",
+  "note": "Monthly refresh (2026-12-07): 5 tracks swapped per playlist. Track order mirrors the live Spotify playlists; new adds sit at the end of each list. New calendar tie-ins: Stygian Bough/Bell Witch & Aerial Ruin (Mahall's 1/20), Ripe + Window Dogs (Roxy at Mahall's 12/16), RJD2 (Grog Shop 2/6). Local bench retained on every list (Fistula, Slow Wake, Axioma, Carlos Jones & the P.L.U.S. Band, Higher Nation, Tropidelic, Kash'd Out, Apostle Jones, Da Land Brass Band, Floco Torres, Mourning [A] BLKstar, Emily Keener, Uno Lady, Marcus Alan Ward, Oregon Space Trail of Doom, Traps PS).",
   "playlists": [
     {
       "key": "couch-lock",
@@ -74,28 +74,8 @@
           "title": "Dreamland Dub"
         },
         {
-          "artist": "Rhododendron",
-          "title": "Firmament"
-        },
-        {
-          "artist": "King Tubby",
-          "title": "Dub From The Roots"
-        },
-        {
-          "artist": "Codeine",
-          "title": "D"
-        },
-        {
           "artist": "King Buffalo",
           "title": "Longing to Be the Mountain"
-        },
-        {
-          "artist": "DOOM GONG",
-          "title": "Still Hoverin'"
-        },
-        {
-          "artist": "Boris",
-          "title": "Farewell"
         },
         {
           "artist": "Axioma",
@@ -116,6 +96,26 @@
         {
           "artist": "Grouper",
           "title": "Heavy Water/I'd Rather Be Sleeping"
+        },
+        {
+          "artist": "Bohren & Der Club Of Gore",
+          "title": "Prowler"
+        },
+        {
+          "artist": "Keith Hudson",
+          "title": "Pick A Dub"
+        },
+        {
+          "artist": "Acid King",
+          "title": "Electric Machine"
+        },
+        {
+          "artist": "OM",
+          "title": "At Giza"
+        },
+        {
+          "artist": "Bell Witch, Aerial Ruin",
+          "title": "King of the Wood"
         }
       ]
     },
@@ -147,24 +147,12 @@
           "title": "Falling Down"
         },
         {
-          "artist": "Protoje, Chronixx",
-          "title": "Who Knows"
-        },
-        {
           "artist": "Sly & The Family Stone",
           "title": "Thank You (Falettinme Be Mice Elf Agin) - Single Version"
         },
         {
-          "artist": "Funkadelic",
-          "title": "Can You Get To That"
-        },
-        {
           "artist": "The Meters",
           "title": "Cissy Strut"
-        },
-        {
-          "artist": "Cymande",
-          "title": "Bra"
         },
         {
           "artist": "Kash'd Out, Tropidelic",
@@ -187,16 +175,8 @@
           "title": "Free Time"
         },
         {
-          "artist": "The Slackers",
-          "title": "Married Girl"
-        },
-        {
           "artist": "Floco Torres",
           "title": "Crater Lake"
-        },
-        {
-          "artist": "Lettuce",
-          "title": "Express Yourself"
         },
         {
           "artist": "Parliament",
@@ -241,6 +221,26 @@
         {
           "artist": "Lee Dorsey",
           "title": "Everything I Do Gonh Be Funky (From Now On)"
+        },
+        {
+          "artist": "Desmond Dekker & The Aces, Desmond Dekker, ACES",
+          "title": "Israelites"
+        },
+        {
+          "artist": "Hepcat",
+          "title": "No Worries"
+        },
+        {
+          "artist": "Sharon Jones & The Dap-Kings",
+          "title": "100 Days, 100 Nights"
+        },
+        {
+          "artist": "Window Dogs",
+          "title": "Saturday"
+        },
+        {
+          "artist": "Ripe",
+          "title": "First Time Feeling"
         }
       ]
     },
@@ -262,10 +262,6 @@
         {
           "artist": "Slowdive",
           "title": "Sugar for the Pill"
-        },
-        {
-          "artist": "Erykah Badu",
-          "title": "Didn't Cha Know"
         },
         {
           "artist": "Mourning [A] BLKstar",
@@ -308,10 +304,6 @@
           "title": "Pine Trees"
         },
         {
-          "artist": "Vashti Bunyan",
-          "title": "Diamond Day"
-        },
-        {
           "artist": "Uno Lady",
           "title": "Venn Diagram"
         },
@@ -322,10 +314,6 @@
         {
           "artist": "Marcus Alan Ward, Broken Keys",
           "title": "Night At The Biltmore"
-        },
-        {
-          "artist": "Linda Perhacs",
-          "title": "Parallelograms"
         },
         {
           "artist": "Houseplant",
@@ -348,16 +336,28 @@
           "title": "Tonight"
         },
         {
-          "artist": "Hiroshi Yoshimura",
-          "title": "Blink"
-        },
-        {
           "artist": "Cleo Sol",
           "title": "Know That You Are Loved"
         },
         {
-          "artist": "Mazzy Star",
-          "title": "Fade Into You"
+          "artist": "Bill Withers",
+          "title": "Grandma's Hands"
+        },
+        {
+          "artist": "Adrianne Lenker",
+          "title": "anything"
+        },
+        {
+          "artist": "Cassandra Jenkins",
+          "title": "Hard Drive"
+        },
+        {
+          "artist": "Cocteau Twins",
+          "title": "Pearly-Dewdrops' Drops"
+        },
+        {
+          "artist": "Harold Budd, Brian Eno",
+          "title": "First Light - Remastered 2004"
         }
       ]
     },
@@ -395,10 +395,6 @@
         {
           "artist": "Kikagaku Moyo",
           "title": "Green Sugar"
-        },
-        {
-          "artist": "Cortex",
-          "title": "Huit octobre 1971"
         },
         {
           "artist": "WITCH",
@@ -441,16 +437,8 @@
           "title": "Ala Vida"
         },
         {
-          "artist": "Cluster",
-          "title": "Hollywood"
-        },
-        {
           "artist": "Glass Beams",
           "title": "Mirage"
-        },
-        {
-          "artist": "Grails",
-          "title": "Future Primitive"
         },
         {
           "artist": "Pink Floyd",
@@ -465,16 +453,28 @@
           "title": "Strings of Light"
         },
         {
-          "artist": "Vulfpeck",
-          "title": "Dean Town"
-        },
-        {
           "artist": "Khruangbin",
           "title": "August 10"
         },
         {
-          "artist": "Explosions In The Sky",
-          "title": "Your Hand In Mine - Remastered"
+          "artist": "Hailu Mergia",
+          "title": "Hari Meru Meru"
+        },
+        {
+          "artist": "Snarky Puppy",
+          "title": "Lingus"
+        },
+        {
+          "artist": "Mildlife",
+          "title": "The Magnificent Moon"
+        },
+        {
+          "artist": "BADBADNOTGOOD",
+          "title": "Can't Leave the Night"
+        },
+        {
+          "artist": "RJD2",
+          "title": "Ghostwriter"
         }
       ]
     }
