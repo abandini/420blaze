@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "note": "Curated 420-adjacent Cleveland shows (jam, Dead, psych, funk/soul, reggae/ska, doom/stoner, conscious hip-hop). Only events verified on a venue/ticketing calendar. Refresh weekly — regenerate this file and the page picks it up automatically; past events auto-hide.",
  "events": [
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "artist": "Wednesday Night Jam (host band + open jam)",
    "venue": "Backstage Bar, Cleveland (West Park)",
    "time": "Every Wed · Host band 8:00 PM, open jam after",
@@ -14,7 +14,7 @@
    "url": "https://www.backstagebarcleveland.com/calendar.php"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-16",
    "artist": "Wednesday Open Mic & Jam",
    "venue": "CODA, Tremont (Cleveland)",
    "time": "Every Wed · Doors 7:30 PM",
@@ -23,26 +23,6 @@
    "vibe": 4,
    "recurs": "weekly",
    "url": "https://danteboccuzzi.com/coda/"
-  },
-  {
-   "date": "2026-12-09",
-   "artist": "King Tuff + Sheer Mag: The Big Rock Tour + Mod Lang",
-   "venue": "Grog Shop, Cleveland Heights",
-   "time": "Doors 7:00 PM · Show 8:00 PM",
-   "price": "$25 adv / $28 dos",
-   "genre": "Garage-Psych / Rock",
-   "vibe": 3,
-   "url": "https://grogshop.gs/tm-event/king-tuff-sheer-mag/"
-  },
-  {
-   "date": "2026-12-10",
-   "artist": "JEFF The Brotherhood + King Buu",
-   "venue": "Mahall's, Lakewood",
-   "time": "Doors 7:00 PM",
-   "price": "From $15",
-   "genre": "Psych / Stoner Garage Rock",
-   "vibe": 4,
-   "url": "https://mahalls20lanes.com/listing/jeff-the-brotherhood/"
   },
   {
    "date": "2026-12-16",
@@ -145,6 +125,16 @@
    "url": "https://grogshop.gs/tm-event/annual-free-weekend-w-axioma-slow-wake-irewyrm-nights-like-knives/"
   },
   {
+   "date": "2027-01-02",
+   "artist": "Ananke + Style Pocket + Montclaire + Bargle Hampton",
+   "venue": "Beachland Tavern, Cleveland",
+   "time": "Doors 7:00 PM · Show 8:00 PM",
+   "price": "",
+   "genre": "Psych Rock / Indie",
+   "vibe": 4,
+   "url": "https://www.beachlandballroom.com/shows/ananke-02-jan"
+  },
+  {
    "date": "2027-01-15",
    "artist": "Houseplant + Jaluski",
    "venue": "Beachland Tavern, Cleveland",
@@ -176,7 +166,7 @@
   },
   {
    "date": "2027-01-23",
-   "artist": "Waterband — 25th Anniversary Show",
+   "artist": "Waterband — 25th Anniversary Show + Lea Marra & The River Boys + Bun Bun & Friends",
    "venue": "Beachland Ballroom, Cleveland",
    "time": "Doors 7:00 PM · Show 8:00 PM",
    "price": "",
@@ -195,6 +185,16 @@
    "url": "https://www.beachlandballroom.com/shows/yonder-mountain-string-band-26-jan"
   },
   {
+   "date": "2027-01-28",
+   "artist": "Trampled by Turtles",
+   "venue": "Agora Theatre, Cleveland",
+   "time": "Doors 7:00 PM",
+   "price": "",
+   "genre": "Bluegrass / Folk-Rock",
+   "vibe": 4,
+   "url": "https://www.agoracleveland.com/events/detail?event_id=1692976"
+  },
+  {
    "date": "2027-01-29",
    "artist": "Dupree's Dead Band (Grateful Dead tribute)",
    "venue": "Beachland Ballroom, Cleveland",
@@ -209,7 +209,7 @@
    "artist": "RJD2",
    "venue": "Grog Shop, Cleveland Heights",
    "time": "Doors 7:30 PM · Show 8:30 PM",
-   "price": "$28.50 adv / $32 dos",
+   "price": "$25 adv / $30 dos",
    "genre": "Instrumental Hip-Hop / Beats",
    "vibe": 4,
    "url": "https://grogshop.gs/tm-event/rjd2/"
