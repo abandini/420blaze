@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "note": "Monthly refresh (2026-12-07): 5 tracks swapped per playlist. Track order mirrors the live Spotify playlists; new adds sit at the end of each list. New calendar tie-ins: Stygian Bough/Bell Witch & Aerial Ruin (Mahall's 1/20), Ripe + Window Dogs (Roxy at Mahall's 12/16), RJD2 (Grog Shop 2/6). Local bench retained on every list (Fistula, Slow Wake, Axioma, Carlos Jones & the P.L.U.S. Band, Higher Nation, Tropidelic, Kash'd Out, Apostle Jones, Da Land Brass Band, Floco Torres, Mourning [A] BLKstar, Emily Keener, Uno Lady, Marcus Alan Ward, Oregon Space Trail of Doom, Traps PS).",
+  "updated": "2026-12-21",
+  "note": "Monthly refresh (2026-12-21): 5 tracks swapped per playlist (oldest adds rotated out). Track order mirrors the live Spotify playlists; new adds sit at the end of each list. New calendar tie-ins: DOOM GONG (Beachland Ballroom 2/19), Wolves in the Throne Room (Mahall's 1/20), Bumpin Uglies (Beachland 2/12–13), That 1 Guy (Beachland Tavern 2/10), Trampled by Turtles (Agora 1/28), Greensky Bluegrass (Beachland 2/10). Local bench retained on every list (Fistula, Slow Wake, Axioma, Carlos Jones & the P.L.U.S. Band, Higher Nation, Tropidelic, Kash'd Out, Apostle Jones, Da Land Brass Band, Floco Torres, Mourning [A] BLKstar, Emily Keener, Uno Lady, Marcus Alan Ward, Oregon Space Trail of Doom, Traps PS).",
   "playlists": [
     {
       "key": "couch-lock",
@@ -18,24 +18,12 @@
           "title": "Bad Days Dub"
         },
         {
-          "artist": "Duster",
-          "title": "Inside Out"
-        },
-        {
           "artist": "Low",
           "title": "Sunflower"
         },
         {
-          "artist": "All Them Witches",
-          "title": "The Marriage Of Coyote Woman"
-        },
-        {
           "artist": "Fistula",
           "title": "Pig Funeral"
-        },
-        {
-          "artist": "Windhand",
-          "title": "Orchard"
         },
         {
           "artist": "YOB",
@@ -50,16 +38,8 @@
           "title": "Black Stars"
         },
         {
-          "artist": "Elder",
-          "title": "Sanctuary"
-        },
-        {
           "artist": "SLIFT",
           "title": "Nimh"
-        },
-        {
-          "artist": "Dead Meadow",
-          "title": "Sleepy Silver Door"
         },
         {
           "artist": "The Congos",
@@ -116,6 +96,26 @@
         {
           "artist": "Bell Witch, Aerial Ruin",
           "title": "King of the Wood"
+        },
+        {
+          "artist": "Yawning Man",
+          "title": "Rock Formations"
+        },
+        {
+          "artist": "Kyuss",
+          "title": "Space Cadet"
+        },
+        {
+          "artist": "DOOM GONG",
+          "title": "Still Hoverin'"
+        },
+        {
+          "artist": "Boris",
+          "title": "Farewell"
+        },
+        {
+          "artist": "Wolves In The Throne Room",
+          "title": "Primal Chasm (Gift of Fire)"
         }
       ]
     },
@@ -131,10 +131,6 @@
           "title": "Funky Kingston"
         },
         {
-          "artist": "The Specials",
-          "title": "A Message to You Rudy - 2015 Remaster"
-        },
-        {
           "artist": "Carlos Jones & The PLUS Band",
           "title": "Cleveland Beat"
         },
@@ -145,14 +141,6 @@
         {
           "artist": "Tropidelic",
           "title": "Falling Down"
-        },
-        {
-          "artist": "Sly & The Family Stone",
-          "title": "Thank You (Falettinme Be Mice Elf Agin) - Single Version"
-        },
-        {
-          "artist": "The Meters",
-          "title": "Cissy Strut"
         },
         {
           "artist": "Kash'd Out, Tropidelic",
@@ -171,16 +159,8 @@
           "title": "Chrysanthemum"
         },
         {
-          "artist": "The Aggrolites",
-          "title": "Free Time"
-        },
-        {
           "artist": "Floco Torres",
           "title": "Crater Lake"
-        },
-        {
-          "artist": "Parliament",
-          "title": "Give Up The Funk (Tear The Roof Off The Sucker)"
         },
         {
           "artist": "The Skatalites",
@@ -241,6 +221,26 @@
         {
           "artist": "Ripe",
           "title": "First Time Feeling"
+        },
+        {
+          "artist": "Toots & The Maytals",
+          "title": "Pressure Drop"
+        },
+        {
+          "artist": "Lettuce",
+          "title": "Phyllis"
+        },
+        {
+          "artist": "The Slackers",
+          "title": "Wasted Days"
+        },
+        {
+          "artist": "Bumpin Uglies",
+          "title": "One Foot in Front of the Other"
+        },
+        {
+          "artist": "That 1 Guy",
+          "title": "Buttmachine"
         }
       ]
     },
@@ -256,24 +256,8 @@
           "title": "Pink Moon"
         },
         {
-          "artist": "Big Thief",
-          "title": "Paul"
-        },
-        {
-          "artist": "Slowdive",
-          "title": "Sugar for the Pill"
-        },
-        {
           "artist": "Mourning [A] BLKstar",
           "title": "Junee"
-        },
-        {
-          "artist": "Julie Byrne",
-          "title": "Follow My Voice"
-        },
-        {
-          "artist": "Jessica Pratt",
-          "title": "Back, Baby"
         },
         {
           "artist": "Alice Coltrane",
@@ -298,10 +282,6 @@
         {
           "artist": "Nala Sinephro",
           "title": "Space 2"
-        },
-        {
-          "artist": "Mary Lattimore",
-          "title": "Pine Trees"
         },
         {
           "artist": "Uno Lady",
@@ -358,6 +338,26 @@
         {
           "artist": "Harold Budd, Brian Eno",
           "title": "First Light - Remastered 2004"
+        },
+        {
+          "artist": "Yo La Tengo",
+          "title": "Nowhere Near"
+        },
+        {
+          "artist": "Mazzy Star",
+          "title": "Fade Into You"
+        },
+        {
+          "artist": "The Durutti Column",
+          "title": "Sketch for Summer"
+        },
+        {
+          "artist": "Trampled by Turtles",
+          "title": "Alone"
+        },
+        {
+          "artist": "Greensky Bluegrass",
+          "title": "Burn Them"
         }
       ]
     },
@@ -385,28 +385,12 @@
           "title": "Up From the South"
         },
         {
-          "artist": "Earthless",
-          "title": "Uluru Rock"
-        },
-        {
-          "artist": "Causa Sui",
-          "title": "Soledad"
-        },
-        {
           "artist": "Kikagaku Moyo",
           "title": "Green Sugar"
         },
         {
           "artist": "WITCH",
           "title": "Lazy Bones"
-        },
-        {
-          "artist": "ACID MOTHERS TEMPLE",
-          "title": "Pink Lady Lemonade ~ You're From Outer Space Part.1 - 2022 Remastered Version"
-        },
-        {
-          "artist": "Octave Cat",
-          "title": "TitTat"
         },
         {
           "artist": "Surprise Chef",
@@ -427,10 +411,6 @@
         {
           "artist": "Traps PS",
           "title": "Industrial Language"
-        },
-        {
-          "artist": "Adrian Younge, Ali Shaheed Muhammad",
-          "title": "Water’s Edge"
         },
         {
           "artist": "El Michels Affair",
@@ -475,6 +455,26 @@
         {
           "artist": "RJD2",
           "title": "Ghostwriter"
+        },
+        {
+          "artist": "Cymande",
+          "title": "Dove"
+        },
+        {
+          "artist": "Cluster",
+          "title": "Hollywood"
+        },
+        {
+          "artist": "Yin Yin",
+          "title": "One Inch Punch"
+        },
+        {
+          "artist": "Mogwai",
+          "title": "Auto Rock"
+        },
+        {
+          "artist": "Explosions In The Sky",
+          "title": "Your Hand In Mine - Remastered"
         }
       ]
     }
